@@ -30,8 +30,10 @@ PHP library converting domain names between IDN and Punycode with TR46 processin
 - **Static analysis:** PHPStan at level 9 (`.github/linters/phpstan.neon`) and Psalm at
   `errorLevel="1"` with `findUnusedCode` (`.github/linters/psalm.xml`), both over `src` and
   `tests`.
-- **Rector:** `CODE_QUALITY`, `DEAD_CODE`, `PHP_83` sets (`.github/linters/rector.php`); CI
-  runs the dry-run.
+- **Rector:** `CODE_QUALITY` and `DEAD_CODE` sets plus `withPhpSets(php83: true)`
+  (`.github/linters/rector.php`); CI runs the dry-run. `composer.lock` is git-ignored, so CI
+  always resolves the newest Rector — Rector 2.9 removed the per-version `SetList::PHP_*`
+  constants, never reintroduce them.
 - Use `declare(strict_types=1);` and typed signatures with declared return types on all new
   code.
 
