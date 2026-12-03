@@ -12,8 +12,8 @@ return RectorConfig::configure()
         __DIR__ . "/../../tests",
     ])
     ->withPhpVersion(PhpVersion::PHP_83)
+    ->withPhpSets(php83: true)
     ->withSets([
         SetList::CODE_QUALITY,
         SetList::DEAD_CODE,
-        SetList::PHP_83,
     ]);
