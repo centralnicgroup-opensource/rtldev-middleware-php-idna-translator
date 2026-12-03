@@ -8,5 +8,5 @@ on:
 
 jobs:
   tests:
-    uses: centralnicgroup-opensource/rtldev-middleware-shareable-workflows/.github/workflows/php-idna-translator-test.yml@main
+    uses: centralnicgroup-opensource/rtldev-middleware-shareable-workflows/.github/workflows/php-idna-translator-test.yml@RSRMID-3225-fix-php-ci
     secrets: inherit
