@@ -73,7 +73,7 @@ composer coverage     # HTML report in reports/html
 - **Supply chain:** `minimumReleaseAge: 1440` in `pnpm-workspace.yaml` is enforced
   workspace-wide — wait out a red build rather than lowering it.
 - **Devcontainer:** the frame is in `.devcontainer/`; the shared behaviour comes from the
-  `devbase` devcontainer Feature (`devbase:2`) and PHP 8.3 from the `php` Feature. Never fork
+  `devbase` devcontainer Feature (`devbase:3`) and PHP 8.3 from the `php` Feature. Never fork
   devbase's scripts here. `apply-php-config.sh` must stay on `onCreateCommand` — it loads
   `ext-intl` before devbase runs `composer install`.
 - **Runtime version policy:** PHP `^8.3` in `composer.json`; Node `engines`
